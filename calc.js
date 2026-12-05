@@ -18,6 +18,21 @@ const PT = {
     return { raw, visit, hourly, ok: hourly >= target,
              weekly: visit * 4.33, biweekly: visit * 2.17,
              minForTarget: target * minutes / 60 };
+  },
+  delivery(price, plate, commission, step) {
+    const c = commission / 100;
+    const list = c < 1 ? price / (1 - c) : NaN;
+    const rounded = step > 0 ? Math.ceil(list / step - 1e-9) * step : list;
+    const netSame = price * (1 - c);
+    return { list, rounded, netSame, profitIn: price - plate, profitSame: netSame - plate,
+             profitList: rounded * (1 - c) - plate, pctApp: netSame > 0 ? plate / netSame * 100 : NaN };
+  },
+  bakery(ingredients, units, packaging, minutes, wage, overheadPct, marginPct) {
+    const labor = minutes / 60 * wage;
+    const batch = (ingredients + labor) * (1 + overheadPct / 100);
+    const unitCost = units > 0 ? batch / units + packaging : NaN;
+    const price = marginPct < 100 ? unitCost / (1 - marginPct / 100) : NaN;
+    return { labor, batch, unitCost, price, profit: price - unitCost, dozen: price * 12 };
   }
 };
 if (typeof module !== "undefined") module.exports = PT;
