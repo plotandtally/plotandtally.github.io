@@ -33,6 +33,13 @@ const PT = {
     const unitCost = units > 0 ? batch / units + packaging : NaN;
     const price = marginPct < 100 ? unitCost / (1 - marginPct / 100) : NaN;
     return { labor, batch, unitCost, price, profit: price - unitCost, dozen: price * 12 };
+  },
+  snow(sqft, rate, minimum, depthMult, minutes, target, events, seasonDisc) {
+    const raw = sqft / 1000 * rate * depthMult;
+    const push = Math.max(raw, minimum);
+    const hourly = minutes > 0 ? push / (minutes / 60) : NaN;
+    const season = push * events * (1 - seasonDisc / 100);
+    return { raw, push, hourly, ok: hourly >= target, season, monthly: season / 4, minForTarget: target * minutes / 60 };
   }
 };
 if (typeof module !== "undefined") module.exports = PT;

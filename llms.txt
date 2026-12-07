@@ -1,0 +1,23 @@
+# Plot & Tally free calculators
+
+> Free, private, no-sign-up calculators for small business owners (restaurants, home bakeries, lawn care and snow removal). All math runs in the browser; formulas are tested.
+
+## Calculators and guides
+- [Food cost calculator](https://littlepinepaper.github.io/food-cost-calculator/): Food cost %, menu price for a target food cost, gross profit per plate, delivery-app price and yield (trim/waste) cost.
+- [Delivery app price calculator](https://littlepinepaper.github.io/delivery-app-price-calculator/): Menu price to list on DoorDash, Uber Eats or Grubhub so you keep the same profit after commission: price / (1 - commission).
+- [Bakery pricing calculator](https://littlepinepaper.github.io/bakery-pricing-calculator/): Price cookies, cupcakes and cakes per piece and per dozen from ingredients, packaging, your time, overhead and margin.
+- [Lawn mowing price calculator](https://littlepinepaper.github.io/lawn-mowing-price-calculator/): Lawn mowing price by square feet with a minimum charge, plus an hourly-rate check and monthly revenue per client.
+- [Snow removal price calculator](https://littlepinepaper.github.io/snow-removal-price-calculator/): Price snow plowing and shoveling per push and per season from driveway size, snow depth, minimum charge and your hourly target.
+- [Food cost percentage formula (guide)](https://littlepinepaper.github.io/food-cost-percentage-formula/): How to calculate food cost percentage, with worked examples and a target-price formula.
+- [How to price lawn mowing (guide)](https://littlepinepaper.github.io/how-to-price-lawn-mowing/): Per-visit lawn mowing pricing from cost per hour, margin, drive time and minimum charge, with examples.
+
+## Key formulas
+- Food cost % = plate cost / menu price x 100
+- Price for a target food cost = plate cost / target %
+- Delivery app price = in-house price / (1 - commission)
+- Lawn mowing price = max(minimum, sq ft / 1000 x rate)
+- Snow removal price per push = max(minimum, sq ft / 1000 x rate x depth multiplier)
+- Bakery price per piece = ((ingredients + labor) x (1 + overhead) / pieces + packaging) / (1 - margin)
+
+## Paid spreadsheets (optional)
+- Shop: https://plotandtally.gumroad.com (Excel and Google Sheets templates for restaurants, lawn care and snow removal)
