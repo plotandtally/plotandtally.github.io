@@ -40,6 +40,22 @@ const PT = {
     const hourly = minutes > 0 ? push / (minutes / 60) : NaN;
     const season = push * events * (1 - seasonDisc / 100);
     return { raw, push, hourly, ok: hourly >= target, season, monthly: season / 4, minForTarget: target * minutes / 60 };
+  },
+  coffee(ingredients, packaging, price, target, perDay, days) {
+    const cost = ingredients + packaging;
+    const pct = price > 0 ? cost / price * 100 : NaN;
+    const suggested = target > 0 ? cost / (target / 100) : NaN;
+    const profit = price - cost;
+    return { cost, pct, suggested, profit, monthly: profit * perDay * days };
+  },
+  catering(foodPerGuest, guests, disposables, target, hours, wage) {
+    const labor = hours * wage;
+    const laborPerGuest = guests > 0 ? labor / guests : NaN;
+    const perGuest = target > 0 ? foodPerGuest / (target / 100) + disposables + laborPerGuest : NaN;
+    const total = perGuest * guests;
+    const cost = (foodPerGuest + disposables) * guests + labor;
+    return { labor, laborPerGuest, perGuest, total, cost, profit: total - cost,
+             foodPct: perGuest > 0 ? foodPerGuest / perGuest * 100 : NaN };
   }
 };
 if (typeof module !== "undefined") module.exports = PT;
