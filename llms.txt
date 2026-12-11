@@ -3,15 +3,15 @@
 > Free, private, no-sign-up calculators for small business owners (restaurants, coffee shops, caterers, home bakeries, lawn care and snow removal). All math runs in the browser; formulas are tested.
 
 ## Calculators and guides
-- [Food cost calculator](https://littlepinepaper.github.io/food-cost-calculator/): Food cost %, menu price for a target food cost, gross profit per plate, delivery-app price and yield (trim/waste) cost.
-- [Delivery app price calculator](https://littlepinepaper.github.io/delivery-app-price-calculator/): Menu price to list on DoorDash, Uber Eats or Grubhub so you keep the same profit after commission: price / (1 - commission).
-- [Bakery pricing calculator](https://littlepinepaper.github.io/bakery-pricing-calculator/): Price cookies, cupcakes and cakes per piece and per dozen from ingredients, packaging, your time, overhead and margin.
-- [Lawn mowing price calculator](https://littlepinepaper.github.io/lawn-mowing-price-calculator/): Lawn mowing price by square feet with a minimum charge, plus an hourly-rate check and monthly revenue per client.
-- [Snow removal price calculator](https://littlepinepaper.github.io/snow-removal-price-calculator/): Price snow plowing and shoveling per push and per season from driveway size, snow depth, minimum charge and your hourly target.
-- [Coffee shop pricing calculator](https://littlepinepaper.github.io/coffee-shop-pricing-calculator/): Cost per cup, drink cost %, the menu price for your target and monthly gross profit for lattes and other drinks.
-- [Catering pricing calculator](https://littlepinepaper.github.io/catering-pricing-calculator/): Catering price per person from food cost per guest, target food cost %, disposables and staff hours, plus a party tray price.
-- [Food cost percentage formula (guide)](https://littlepinepaper.github.io/food-cost-percentage-formula/): How to calculate food cost percentage, with worked examples and a target-price formula.
-- [How to price lawn mowing (guide)](https://littlepinepaper.github.io/how-to-price-lawn-mowing/): Per-visit lawn mowing pricing from cost per hour, margin, drive time and minimum charge, with examples.
+- [Food cost calculator](https://plotandtally.github.io/food-cost-calculator/): Food cost %, menu price for a target food cost, gross profit per plate, delivery-app price and yield (trim/waste) cost.
+- [Delivery app price calculator](https://plotandtally.github.io/delivery-app-price-calculator/): Menu price to list on DoorDash, Uber Eats or Grubhub so you keep the same profit after commission: price / (1 - commission).
+- [Bakery pricing calculator](https://plotandtally.github.io/bakery-pricing-calculator/): Price cookies, cupcakes and cakes per piece and per dozen from ingredients, packaging, your time, overhead and margin.
+- [Lawn mowing price calculator](https://plotandtally.github.io/lawn-mowing-price-calculator/): Lawn mowing price by square feet with a minimum charge, plus an hourly-rate check and monthly revenue per client.
+- [Snow removal price calculator](https://plotandtally.github.io/snow-removal-price-calculator/): Price snow plowing and shoveling per push and per season from driveway size, snow depth, minimum charge and your hourly target.
+- [Coffee shop pricing calculator](https://plotandtally.github.io/coffee-shop-pricing-calculator/): Cost per cup, drink cost %, the menu price for your target and monthly gross profit for lattes and other drinks.
+- [Catering pricing calculator](https://plotandtally.github.io/catering-pricing-calculator/): Catering price per person from food cost per guest, target food cost %, disposables and staff hours, plus a party tray price.
+- [Food cost percentage formula (guide)](https://plotandtally.github.io/food-cost-percentage-formula/): How to calculate food cost percentage, with worked examples and a target-price formula.
+- [How to price lawn mowing (guide)](https://plotandtally.github.io/how-to-price-lawn-mowing/): Per-visit lawn mowing pricing from cost per hour, margin, drive time and minimum charge, with examples.
 
 ## Key formulas
 - Food cost % = plate cost / menu price x 100
