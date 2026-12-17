@@ -56,6 +56,16 @@ const PT = {
     const cost = (foodPerGuest + disposables) * guests + labor;
     return { labor, laborPerGuest, perGuest, total, cost, profit: total - cost,
              foodPct: perGuest > 0 ? foodPerGuest / perGuest * 100 : NaN };
+  },
+  pwash(houseSqft, houseRate, storyMult, driveSqft, driveRate, heavyPct, minimum, hours, target) {
+    const house = houseSqft * houseRate * storyMult;
+    const drive = driveSqft * driveRate;
+    const subtotal = (house + drive) * (1 + heavyPct / 100);
+    const price = Math.max(subtotal, minimum);
+    const area = houseSqft + driveSqft;
+    const hourly = hours > 0 ? price / hours : NaN;
+    return { house, drive, subtotal, price, minApplied: subtotal < minimum,
+             perSqft: area > 0 ? price / area : NaN, hourly, ok: hourly >= target, minForTarget: target * hours };
   }
 };
 if (typeof module !== "undefined") module.exports = PT;
