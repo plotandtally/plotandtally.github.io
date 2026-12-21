@@ -1,6 +1,6 @@
 # Plot & Tally free calculators
 
-> Free, private, no-sign-up calculators for small business owners (restaurants, coffee shops, caterers, home bakeries, lawn care, snow removal and pressure washing). All math runs in the browser; formulas are tested.
+> Free, private, no-sign-up calculators for small business owners (restaurants, coffee shops, caterers, home bakers, crafters and Etsy sellers, lawn care, snow removal, pressure washing and window cleaning). All math runs in the browser; formulas are tested.
 
 ## Calculators and guides
 - [Food cost calculator](https://plotandtally.github.io/food-cost-calculator/): Food cost %, menu price for a target food cost, gross profit per plate, delivery-app price and yield (trim/waste) cost.
@@ -11,6 +11,11 @@
 - [Coffee shop pricing calculator](https://plotandtally.github.io/coffee-shop-pricing-calculator/): Cost per cup, drink cost %, the menu price for your target and monthly gross profit for lattes and other drinks.
 - [Catering pricing calculator](https://plotandtally.github.io/catering-pricing-calculator/): Catering price per person from food cost per guest, target food cost %, disposables and staff hours, plus a party tray price.
 - [Pressure washing price calculator](https://plotandtally.github.io/pressure-washing-price-calculator/): Price a house wash and driveway cleaning by square foot with story and heavy-dirt surcharges, a minimum charge and an hourly check.
+- [Cake pricing calculator](https://plotandtally.github.io/cake-pricing-calculator/): Price a custom cake per cake and per serving from ingredients, supplies, your hours, overhead and margin.
+- [Cookie pricing calculator](https://plotandtally.github.io/cookie-pricing-calculator/): Price decorated and plain cookies per cookie and per dozen, including decorating time and packaging.
+- [Craft pricing calculator](https://plotandtally.github.io/craft-pricing-calculator/): Wholesale and retail prices for handmade products, plus the price that keeps your margin after Etsy or other selling fees.
+- [Etsy fee calculator](https://plotandtally.github.io/etsy-fee-calculator/): Etsy fees per sale in 2026 (listing, 6.5% transaction, processing, Offsite Ads), your profit, and the price for a target profit.
+- [Window cleaning price calculator](https://plotandtally.github.io/window-cleaning-price-calculator/): Window cleaning quote per window with screens, tracks, story surcharge, minimum charge and an hourly check.
 - [Food cost percentage formula (guide)](https://plotandtally.github.io/food-cost-percentage-formula/): How to calculate food cost percentage, with worked examples and a target-price formula.
 - [How to price lawn mowing (guide)](https://plotandtally.github.io/how-to-price-lawn-mowing/): Per-visit lawn mowing pricing from cost per hour, margin, drive time and minimum charge, with examples.
 
@@ -24,6 +29,10 @@
 - Catering price per person = food cost per guest / target % + disposables + labor / guests
 - Pressure washing job price = max(minimum, (siding sq ft x rate x story multiplier + concrete sq ft x rate) x (1 + surcharge))
 - Bakery price per piece = ((ingredients + labor) x (1 + overhead) / pieces + packaging) / (1 - margin)
+- Cake price = (ingredients + supplies + hours x wage) x (1 + overhead) / (1 - margin); per serving = cake price / servings
+- Craft price after fees = (cost + fixed fee) / (1 - fee % - margin %); classic wholesale = cost x 2, retail = wholesale x 2
+- Etsy fees (US, 2026) = 0.20 listing + 6.5% x (item + shipping) + 3% x order total incl. tax + 0.25 (+ 12-15% Offsite Ads, capped at 100)
+- Window cleaning price = max(minimum, (windows x rate + screens x rate + tracks x rate) x story multiplier)
 
 ## Paid spreadsheets (optional)
-- Shop: https://plotandtally.gumroad.com (Excel and Google Sheets templates for restaurants, lawn care, snow removal and pressure washing)
+- Shop: https://plotandtally.gumroad.com (Excel and Google Sheets templates for restaurants, makers, lawn care, snow removal, pressure washing and window cleaning)
