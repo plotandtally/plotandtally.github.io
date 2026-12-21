@@ -38,3 +38,4 @@
 - Shop: https://plotandtally.gumroad.com (Excel and Google Sheets templates for restaurants, makers, lawn care, snow removal, pressure washing and window cleaning)
 
 - [Free instant quote widget for service business websites](https://plotandtally.github.io/quote-widget/): lawn care, pressure washing and window cleaning businesses set their rates and embed a free instant-quote calculator on their site or share it as a link.
+- [Free spreadsheets](https://plotandtally.github.io/free-sheets/): free downloadable lawn care quote, pressure washing quote and food cost sheets for Excel and Google Sheets.
