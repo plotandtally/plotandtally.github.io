@@ -66,6 +66,49 @@ const PT = {
     const hourly = hours > 0 ? price / hours : NaN;
     return { house, drive, subtotal, price, minApplied: subtotal < minimum,
              perSqft: area > 0 ? price / area : NaN, hourly, ok: hourly >= target, minForTarget: target * hours };
+  },
+  cake(ingredients, supplies, hours, wage, overheadPct, marginPct, servings) {
+    const labor = hours * wage;
+    const cost = (ingredients + supplies + labor) * (1 + overheadPct / 100);
+    const price = marginPct < 100 ? cost / (1 - marginPct / 100) : NaN;
+    return { labor, cost, price, profit: price - cost, perServing: servings > 0 ? price / servings : NaN,
+             costPerServing: servings > 0 ? cost / servings : NaN };
+  },
+  craft(materials, minutes, wage, overheadPct, packaging, feePct, feeFixed, marginPct) {
+    const labor = minutes / 60 * wage;
+    const cost = (materials + labor) * (1 + overheadPct / 100) + packaging;
+    const wholesale = cost * 2, retail = wholesale * 2;
+    const d = 1 - feePct / 100 - marginPct / 100;
+    const price = d > 0 ? (cost + feeFixed) / d : NaN;
+    const fees = price * feePct / 100 + feeFixed;
+    return { labor, cost, wholesale, retail, price, fees, profit: price - fees - cost };
+  },
+  etsy(price, shipping, itemCost, shipCost, offsitePct, taxPct, txPct, procPct, procFixed, listing) {
+    const sale = price + shipping;
+    const tx = sale * txPct / 100;
+    const proc = sale * (1 + taxPct / 100) * procPct / 100 + procFixed;
+    const offsite = Math.min(sale * offsitePct / 100, 100);
+    const fees = tx + proc + offsite + listing;
+    const profit = sale - fees - itemCost - shipCost;
+    return { sale, tx, proc, offsite, listing, fees, feePct: sale > 0 ? fees / sale * 100 : NaN,
+             profit, margin: sale > 0 ? profit / sale * 100 : NaN };
+  },
+  etsyPriceFor(targetProfit, shipping, itemCost, shipCost, offsitePct, taxPct, txPct, procPct, procFixed, listing) {
+    const v = (txPct + offsitePct + (1 + taxPct / 100) * procPct) / 100;
+    if (v >= 1) return NaN;
+    let sale = (targetProfit + itemCost + shipCost + procFixed + listing) / (1 - v);
+    if (sale * offsitePct / 100 > 100) {
+      const v2 = (txPct + (1 + taxPct / 100) * procPct) / 100;
+      sale = (targetProfit + itemCost + shipCost + procFixed + listing + 100) / (1 - v2);
+    }
+    return sale - shipping;
+  },
+  window(windows, perWindow, screens, perScreen, tracks, perTrack, storyMult, minimum, hours, target) {
+    const sub = (windows * perWindow + screens * perScreen + tracks * perTrack) * storyMult;
+    const price = Math.max(sub, minimum);
+    const hourly = hours > 0 ? price / hours : NaN;
+    return { sub, price, minApplied: sub < minimum, hourly, ok: hourly >= target,
+             perWindow: windows > 0 ? price / windows : NaN, minForTarget: target * hours };
   }
 };
 if (typeof module !== "undefined") module.exports = PT;
