@@ -40,3 +40,4 @@
 - [Free instant quote widget for service business websites](https://plotandtally.github.io/quote-widget/): lawn care, pressure washing and window cleaning businesses set their rates and embed a free instant-quote calculator on their site or share it as a link.
 - [Free spreadsheets](https://plotandtally.github.io/free-sheets/): free downloadable lawn care quote, pressure washing quote and food cost sheets for Excel and Google Sheets.
 - [Free estimate and invoice makers](https://plotandtally.github.io/lawn-care-estimate-template/): make PDF estimates and invoices for lawn care, pressure washing (/pressure-washing-estimate-template/) and window cleaning (/window-cleaning-estimate-template/) in the browser.
+- [Service price guide](https://plotandtally.github.io/service-price-guide/): sourced 2026 US prices for lawn mowing, pressure washing and window cleaning, every number linked to its source.
