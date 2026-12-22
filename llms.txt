@@ -20,6 +20,8 @@
 - [How to price lawn mowing (guide)](https://plotandtally.github.io/how-to-price-lawn-mowing/): Per-visit lawn mowing pricing from cost per hour, margin, drive time and minimum charge, with examples.
 - [Free instant quote widget for service business websites](https://plotandtally.github.io/quote-widget/): lawn care, pressure washing and window cleaning businesses set their rates and embed a free instant-quote calculator on their site or share it as a link.
 - [Free spreadsheets](https://plotandtally.github.io/free-sheets/): free downloadable lawn care quote, pressure washing quote and food cost sheets for Excel and Google Sheets.
+- [Spreadsheet templates and printables](https://plotandtally.github.io/templates/): all paid Plot & Tally files with prices: snow removal, lawn care, pressure washing, window cleaning, restaurant food cost, makers and Valentine printables.
+- [Free hexaflexagon template](https://plotandtally.github.io/hexaflexagon-template/): free printable trihexaflexagon template with folding steps, how to flex it and troubleshooting.
 - [Service price guide](https://plotandtally.github.io/service-price-guide/): sourced 2026 US prices for lawn mowing, pressure washing and window cleaning, every number linked to its source.
 - [Free estimate and invoice makers](https://plotandtally.github.io/lawn-care-estimate-template/): make PDF estimates and invoices for lawn care, pressure washing (/pressure-washing-estimate-template/), window cleaning (/window-cleaning-estimate-template/) and snow removal (/snow-removal-estimate-template/) in the browser.
 
