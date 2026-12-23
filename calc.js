@@ -109,6 +109,27 @@ const PT = {
     const hourly = hours > 0 ? price / hours : NaN;
     return { sub, price, minApplied: sub < minimum, hourly, ok: hourly >= target,
              perWindow: windows > 0 ? price / windows : NaN, minForTarget: target * hours };
+  },
+  landscape(sqft, depthIn, perYard, other, markupPct, manHours, rate, fees, minimum, wage) {
+    const yards = sqft * depthIn / 324;
+    const matCost = yards * perYard + other;
+    const materials = matCost * (1 + markupPct / 100);
+    const labor = manHours * rate;
+    const sub = materials + labor + fees;
+    const price = Math.max(sub, minimum);
+    const gross = price - matCost - fees - manHours * wage;
+    return { yards, matCost, materials, labor, sub, price, minApplied: sub < minimum, gross,
+             margin: price > 0 ? gross / price * 100 : NaN, perSqft: sqft > 0 ? price / sqft : NaN };
+  },
+  paint(length, width, height, doors, windows, ceiling, coats, coverage, perGallon, speed, prepHours, wage, supplies, overheadPct, marginPct) {
+    const walls = Math.max(2 * (length + width) * height - doors * 20 - windows * 15, 0);
+    const area = walls + (ceiling ? length * width : 0);
+    const gallons = coverage > 0 ? Math.ceil(area * coats / coverage - 1e-9) : NaN;
+    const hours = speed > 0 ? area * coats / speed + prepHours : NaN;
+    const labor = hours * wage;
+    const cost = (gallons * perGallon + supplies + labor) * (1 + overheadPct / 100);
+    const price = marginPct < 100 ? cost / (1 - marginPct / 100) : NaN;
+    return { walls, area, gallons, hours, labor, cost, price, profit: price - cost, perSqft: area > 0 ? price / area : NaN };
   }
 };
 if (typeof module !== "undefined") module.exports = PT;
