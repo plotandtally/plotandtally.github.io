@@ -1,6 +1,6 @@
 # Plot & Tally free calculators
 
-> Free, private, no-sign-up calculators for small business owners (restaurants, coffee shops, caterers, home bakers, crafters and Etsy sellers, lawn care, snow removal, pressure washing and window cleaning). All math runs in the browser; formulas are tested.
+> Free, private, no-sign-up calculators for small business owners (restaurants, coffee shops, caterers, home bakers, crafters and Etsy sellers, lawn care, snow removal, pressure washing, window cleaning, landscaping and painting). All math runs in the browser; formulas are tested.
 
 ## Calculators and guides
 - [Food cost calculator](https://plotandtally.github.io/food-cost-calculator/): Food cost %, menu price for a target food cost, gross profit per plate, delivery-app price and yield (trim/waste) cost.
@@ -16,6 +16,8 @@
 - [Craft pricing calculator](https://plotandtally.github.io/craft-pricing-calculator/): Wholesale and retail prices for handmade products, plus the price that keeps your margin after Etsy or other selling fees.
 - [Etsy fee calculator](https://plotandtally.github.io/etsy-fee-calculator/): Etsy fees per sale in 2026 (listing, 6.5% transaction, processing, Offsite Ads), your profit, and the price for a target profit.
 - [Window cleaning price calculator](https://plotandtally.github.io/window-cleaning-price-calculator/): Window cleaning quote per window with screens, tracks, story surcharge, minimum charge and an hourly check.
+- [Landscaping price calculator](https://plotandtally.github.io/landscaping-price-calculator/): Price a landscaping or mulch job from cubic yards, material markup, crew hours, delivery and dump fees, with a minimum charge and gross margin.
+- [Painting price calculator](https://plotandtally.github.io/painting-price-calculator/): Price an interior painting job per room and per square foot from wall area, coats, paint, prep hours, overhead and margin.
 - [Food cost percentage formula (guide)](https://plotandtally.github.io/food-cost-percentage-formula/): How to calculate food cost percentage, with worked examples and a target-price formula.
 - [How to price lawn mowing (guide)](https://plotandtally.github.io/how-to-price-lawn-mowing/): Per-visit lawn mowing pricing from cost per hour, margin, drive time and minimum charge, with examples.
 - [Free instant quote widget for service business websites](https://plotandtally.github.io/quote-widget/): lawn care, pressure washing and window cleaning businesses set their rates and embed a free instant-quote calculator on their site or share it as a link.
@@ -40,6 +42,8 @@
 - Craft price after fees = (cost + fixed fee) / (1 - fee % - margin %); classic wholesale = cost x 2, retail = wholesale x 2
 - Etsy fees (US, 2026) = 0.20 listing + 6.5% x (item + shipping) + 3% x order total incl. tax + 0.25 (+ 12-15% Offsite Ads, capped at 100)
 - Window cleaning price = max(minimum, (windows x rate + screens x rate + tracks x rate) x story multiplier)
+- Landscaping job price = max(minimum, (sq ft x depth in / 324 x cost per yard + other materials) x (1 + markup) + crew hours x rate + fees)
+- Painting job price = (paint + supplies + hours x labor cost) x (1 + overhead) / (1 - margin); hours = area x coats / speed + prep
 
 ## Paid spreadsheets (optional)
 - Shop: https://plotandtally.gumroad.com (Excel and Google Sheets templates for restaurants, makers, lawn care, snow removal, pressure washing and window cleaning)
