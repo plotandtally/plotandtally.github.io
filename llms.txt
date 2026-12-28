@@ -45,5 +45,8 @@
 - Landscaping job price = max(minimum, (sq ft x depth in / 324 x cost per yard + other materials) x (1 + markup) + crew hours x rate + fees)
 - Painting job price = (paint + supplies + hours x labor cost) x (1 + overhead) / (1 - margin); hours = area x coats / speed + prep
 
+## Design tools (free, in the browser)
+- Halftone generator: https://plotandtally.github.io/halftone-generator/ (image to vector halftone dots, SVG and PNG download, no upload)
+
 ## Paid spreadsheets (optional)
 - Shop: https://plotandtally.gumroad.com (Excel and Google Sheets templates for restaurants, makers, lawn care, snow removal, pressure washing and window cleaning)
