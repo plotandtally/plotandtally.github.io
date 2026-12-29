@@ -47,7 +47,7 @@
 
 ## Design tools (free, in the browser)
 - Halftone generator: https://plotandtally.github.io/halftone-generator/ (image to vector halftone dots, SVG and PNG download, no upload)
-- DTF halftone generator: https://plotandtally.github.io/dtf-halftone/ (300 DPI dots for shirt prints, with the shirt color removed; no upload)
+- DTF halftone generator: https://plotandtally.github.io/dtf-halftone/ (300 DPI dots for shirt prints, with the shirt color removed, a set smallest dot, and a free printer test card; no upload)
 - Posterize image: https://plotandtally.github.io/posterize-image/ (a photo in a few flat colors, as SVG layers; no upload)
 - Photo to stencil: https://plotandtally.github.io/photo-to-stencil/ (cut files with bridges added, so no piece falls out; no upload)
 - Ben-Day dots: https://plotandtally.github.io/ben-day-dots/ (comic dots of one size, and how they differ from halftone; no upload)
