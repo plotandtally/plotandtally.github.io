@@ -52,5 +52,8 @@
 - Photo to stencil: https://plotandtally.github.io/photo-to-stencil/ (cut files with bridges added, so no piece falls out; no upload)
 - Ben-Day dots: https://plotandtally.github.io/ben-day-dots/ (comic dots of one size, and how they differ from halftone; no upload)
 
+## For birthdays and hobbies (free, in the browser)
+- Birth year weather: https://plotandtally.github.io/birth-year-weather/ (the measured high, low, rain and snow on a date from 1940 to 2025 for US towns, from NOAA GHCN-Daily station records, with the whole year drawn as color stripes)
+
 ## Paid spreadsheets (optional)
 - Shop: https://plotandtally.gumroad.com (Excel and Google Sheets templates for restaurants, makers, lawn care, snow removal, pressure washing and window cleaning)
